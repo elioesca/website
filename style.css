@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+}
+main {
+    padding: 20px;
+}
+.carte {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #fafafa;
+}
+footer {
+    background-color: #eee;
+    padding: 10px;
+    text-align: center;
+}
+/* ---- Bandeau cookies simple (CSS only) ---- */
+.cookies { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; }
+.cookies__toggle { display: none; }
+.cookies__bar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; padding: 10px 15px; background: #111; color: #fff;
+}
+.cookies__bar a { color: #9bd; text-decoration: underline; }
+/* Quand on coche la case, on masque le bandeau */
+.cookies__toggle:checked + .cookies__bar { display: none; }
+
+.btn-small {
+    display: inline-block; background: #2d6cdf; color: #fff; border: none;
+    padding: 6px 10px; border-radius: 4px; cursor: pointer; text-decoration: none;
+}
+.btn-small:hover { filter: brightness(0.95); }
